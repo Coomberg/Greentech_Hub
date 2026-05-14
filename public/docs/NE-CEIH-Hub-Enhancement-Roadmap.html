@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NE-CEIH Hub — Enhancement Roadmap & Next Steps</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', system-ui, sans-serif; background: #0F172A; color: #E2E8F0; line-height: 1.7; }
+  .container { max-width: 900px; margin: 0 auto; padding: 48px 32px; }
+  h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  h2 { font-size: 20px; font-weight: 700; color: #22C55E; margin-top: 40px; margin-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px; }
+  h3 { font-size: 16px; font-weight: 600; color: #fff; margin-top: 24px; margin-bottom: 8px; }
+  p { color: #94A3B8; margin-bottom: 12px; }
+  .subtitle { color: #16A34A; font-size: 14px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
+  .meta { color: #475569; font-size: 12px; margin-bottom: 32px; font-family: 'DM Mono', monospace; }
+  .badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.05em; margin-right: 8px; }
+  .badge-green { background: rgba(22,163,74,0.2); color: #22C55E; }
+  .badge-blue { background: rgba(59,130,246,0.2); color: #60A5FA; }
+  .badge-amber { background: rgba(245,158,11,0.2); color: #FBBF24; }
+  .badge-purple { background: rgba(139,92,246,0.2); color: #A78BFA; }
+  .badge-red { background: rgba(239,68,68,0.2); color: #F87171; }
+  .card { background: rgba(30,41,59,0.7); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 24px; margin-bottom: 16px; }
+  .card-highlight { border-left: 3px solid #16A34A; }
+  .priority-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .priority-table th { text-align: left; padding: 10px 16px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #64748B; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .priority-table td { padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 14px; }
+  .priority-table tr:hover { background: rgba(255,255,255,0.02); }
+  ul { padding-left: 20px; margin-bottom: 12px; }
+  li { color: #94A3B8; margin-bottom: 6px; }
+  li strong { color: #E2E8F0; }
+  .module-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
+  .module-chip { background: rgba(30,41,59,0.5); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 12px; font-size: 12px; }
+  .module-chip .label { color: #fff; font-weight: 600; font-size: 13px; }
+  .module-chip .detail { color: #64748B; font-size: 11px; margin-top: 4px; }
+  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); text-align: center; }
+  .footer p { color: #334155; font-size: 11px; }
+  @media print {
+    body { background: #fff; color: #1E293B; }
+    .card { border: 1px solid #E2E8F0; }
+    h2 { color: #15803D; }
+    p, li { color: #475569; }
+    li strong, h3 { color: #1E293B; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<p class="subtitle">brilAIante / GIS Innovation Ltd</p>
+<h1>North East Clean Energy Intelligence Hub</h1>
+<h1 style="color:#16A34A; font-size:22px; margin-bottom:4px;">Enhancement Roadmap & Next Steps</h1>
+<p class="meta">Document version: 1.0 &mdash; April 2026 &mdash; CONFIDENTIAL</p>
+
+<!-- Current State -->
+<h2>1. Current MVP State</h2>
+<p>The NE-CEIH Hub MVP is a fully functional 13-module intelligence platform built on React, TypeScript, Vite, and Tailwind CSS. It implements all four processing levels defined in the functional specification:</p>
+
+<div class="module-grid">
+  <div class="module-chip" style="border-left:3px solid #14B8A6">
+    <div class="label">Level 1: Telemetry</div>
+    <div class="detail">Neronis&reg; Protocol &mdash; IoT ingestion, sub-metering, environmental sensing, predictive maintenance</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #818CF8">
+    <div class="label">Level 2: Climate Intelligence</div>
+    <div class="detail">Agentic AI for ESG normalisation, Scope 1/2/3 harmonisation, disclosure quality scoring</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #38BDF8">
+    <div class="label">Level 3: Digital Twin</div>
+    <div class="detail">Predictive load forecasting, retrofit simulation, spatial-temporal LAEP modelling</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #F59E0B">
+    <div class="label">Level 4: NEYPED</div>
+    <div class="detail">Public estate decarbonisation, funding mapping, hub &amp; spoke coordination</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #10B981">
+    <div class="label">DLT Layer: Green H2</div>
+    <div class="detail">Distributed ledger hydrogen certification, GridFlex integration, source-of-origin tracking</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #84CC16">
+    <div class="label">Just Transition</div>
+    <div class="detail">Skills gap mapping, workforce forecasting, college curriculum alignment</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #22C55E">
+    <div class="label">Bankability Studio</div>
+    <div class="detail">LCOE, IRR, NPV, DSCR, lender-ready financial models, sensitivity analysis</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #EAB308">
+    <div class="label">Grid &amp; BESS Stacker</div>
+    <div class="detail">Connection queues, curtailment analysis, revenue stack optimisation</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #06B6D4">
+    <div class="label">Supply-Chain Cockpit</div>
+    <div class="detail">VSME compliance, SME activation, Scope 1/2/3 tracking per supplier</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #F97316">
+    <div class="label">Policy Navigator</div>
+    <div class="detail">Cross-jurisdiction incentive mapping, OBBBA/FEOC compliance, IRR uplift</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #A855F7">
+    <div class="label">Data API Fabric</div>
+    <div class="detail">Unified normalised data backbone, 8 live feeds, IaaS monetisation layer</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #F43F5E">
+    <div class="label">Cross-Module Intelligence</div>
+    <div class="detail">Real-time data flow map, event propagation, 15 inter-module data flows</div>
+  </div>
+  <div class="module-chip" style="border-left:3px solid #22C55E">
+    <div class="label">Onboarding Wizard</div>
+    <div class="detail">5-stage guided entity registration with AI document extraction and module activation</div>
+  </div>
+</div>
+
+<!-- Enhancement Roadmap -->
+<h2>2. Enhancement Roadmap &mdash; Prioritised by Demo Impact</h2>
+
+<table class="priority-table">
+  <thead>
+    <tr>
+      <th>Priority</th>
+      <th>Enhancement</th>
+      <th>Effort</th>
+      <th>Demo Impact</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="badge badge-red">P1</span></td>
+      <td><strong>Interactive Scenario Cascade</strong></td>
+      <td>Medium</td>
+      <td>Transformative</td>
+      <td>Planned</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-amber">P2</span></td>
+      <td><strong>Regional Map Visualisation</strong></td>
+      <td>Medium</td>
+      <td>High</td>
+      <td>Planned</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-green">P3</span></td>
+      <td><strong>Live Telemetry Simulation</strong></td>
+      <td>Low</td>
+      <td>High</td>
+      <td>Planned</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-blue">P4</span></td>
+      <td><strong>AI Chat / Query Interface</strong></td>
+      <td>Low-Medium</td>
+      <td>High</td>
+      <td>Planned</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-purple">P5</span></td>
+      <td><strong>Executive Report Generator</strong></td>
+      <td>Medium</td>
+      <td>High</td>
+      <td>Planned</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- P1 Detail -->
+<div class="card card-highlight">
+  <h3><span class="badge badge-red">P1</span> Interactive Scenario Cascade</h3>
+  <p><strong>The killer demo moment.</strong> A single panel where a stakeholder adjusts one variable &mdash; &ldquo;CfD strike price drops to &pound;44/MWh&rdquo; or &ldquo;Hartlepool grid constraint resolved&rdquo; &mdash; and the impact <em>visibly ripples</em> across all 13 modules in real time.</p>
+  <ul>
+    <li><strong>Bankability scores</strong> recalculate (IRR, NPV, DSCR shift)</li>
+    <li><strong>NEYPED funding gap</strong> narrows as project viability improves</li>
+    <li><strong>Just Transition forecasts</strong> update job creation projections</li>
+    <li><strong>Hydrogen DLT</strong> production economics change</li>
+    <li><strong>Grid module</strong> shows updated curtailment and constraint impacts</li>
+  </ul>
+  <p><strong>Why this matters:</strong> This demonstrates the entire value proposition &mdash; that this isn&rsquo;t 13 separate tools, it&rsquo;s an <em>interconnected intelligence system</em>. Nothing else in the market shows policy-to-project-to-workforce cascade effects in real time.</p>
+</div>
+
+<!-- P2 Detail -->
+<div class="card">
+  <h3><span class="badge badge-amber">P2</span> Regional Map Visualisation</h3>
+  <p>A stylised SVG or Mapbox map of the NE corridor showing:</p>
+  <ul>
+    <li>Project locations with status-coloured pins (Dogger Bank, Net Zero Teesside, Byers Gill, etc.)</li>
+    <li>Grid nodes with constraint severity halos</li>
+    <li>Hydrogen production sites with DLT certification badges</li>
+    <li>Public estates with decarbonisation progress indicators</li>
+    <li>LAEP zones: heat networks, EV charging corridors, agrivoltaics viability</li>
+  </ul>
+  <p><strong>Why this matters:</strong> Geography is the anchor of the NE corridor pitch. For a TVCA or NZIIC audience, seeing <em>their geography</em> on screen is immediately credible and engaging.</p>
+</div>
+
+<!-- P3 Detail -->
+<div class="card">
+  <h3><span class="badge badge-green">P3</span> Live Telemetry Simulation</h3>
+  <p>Transform the Neronis&reg; Telemetry module from static readings to a living system:</p>
+  <ul>
+    <li>Sensor values tick in real time (setInterval-based animation)</li>
+    <li>Gauges and progress bars animate smoothly</li>
+    <li>Triggered predictive maintenance alert: &ldquo;Heat pump compressor vibration exceeds threshold &mdash; maintenance recommended in 48hrs&rdquo;</li>
+    <li>Environmental quality alerts when CO2 exceeds 1000ppm</li>
+  </ul>
+  <p><strong>Why this matters:</strong> Low development effort, high perceptual impact. Transforms a mockup into something that <em>feels operational</em>.</p>
+</div>
+
+<!-- P4 Detail -->
+<div class="card">
+  <h3><span class="badge badge-blue">P4</span> AI Chat / Query Interface</h3>
+  <p>A conversational panel (Claude API-backed or simulated) where presenters can type natural language queries:</p>
+  <ul>
+    <li>&ldquo;Which NHS Trust has the biggest funding gap for heat pump retrofit?&rdquo;</li>
+    <li>&ldquo;What&rsquo;s the total Scope 1 emissions for Teesside industrial cluster?&rdquo;</li>
+    <li>&ldquo;Show me skills gaps in the hydrogen sector&rdquo;</li>
+  </ul>
+  <p><strong>Why this matters:</strong> Validates the &ldquo;agentic AI&rdquo; positioning from the functional specification. Even pre-loaded Q&amp;A pairs work for demo, with a clear &ldquo;live API integration planned&rdquo; note.</p>
+</div>
+
+<!-- P5 Detail -->
+<div class="card">
+  <h3><span class="badge badge-purple">P5</span> Executive Report Generator</h3>
+  <p>One-click generation of structured outputs:</p>
+  <ul>
+    <li><strong>Investor Brief:</strong> Cross-module summary for project finance audiences</li>
+    <li><strong>PSDS Application:</strong> Pre-populated public sector decarbonisation grant application</li>
+    <li><strong>VSME Baseline Report:</strong> Minimum viable footprint report for SME suppliers</li>
+    <li><strong>Regional Skills Report:</strong> Workforce gap analysis for colleges and LEPs</li>
+  </ul>
+  <p><strong>Why this matters:</strong> Shows the end-to-end value chain: raw telemetry in &rarr; bankable report out. This is what makes the platform <em>useful</em> rather than just <em>interesting</em>.</p>
+</div>
+
+<!-- Onboarding -->
+<h2>3. Entity Onboarding Process</h2>
+<p>The Hub now includes a 5-stage guided onboarding wizard that adapts to entity type:</p>
+
+<div class="card">
+  <h3>Stage 1: Entity Registration</h3>
+  <p>Universal entry point. Entity selects type (NHS Trust, Local Authority, School, College, SME Supplier, Industrial Cluster, H2 Producer). Type selection <strong>branches the wizard</strong> into the relevant pathway.</p>
+</div>
+
+<div class="card">
+  <h3>Stage 2: Pathway-Specific Data Collection</h3>
+  <p>Tailored forms per entity type:</p>
+  <ul>
+    <li><strong>NHS Trust:</strong> Building portfolio, heating system, BMS status, metering level. Activates the Clinical Wedge for NHS-specific constraints.</li>
+    <li><strong>Local Authority:</strong> Estate details, energy spend, existing interventions.</li>
+    <li><strong>SME Supplier:</strong> Sector, employees, certifications, existing carbon data. Triggers VSME Baseline Generator.</li>
+    <li><strong>H2 Producer:</strong> Electrolyser specs, energy source contracts, grid connection. Registers for DLT certification.</li>
+    <li><strong>College:</strong> Clean energy programmes, enrollment data. Feeds Just Transition skills alignment.</li>
+  </ul>
+</div>
+
+<div class="card card-highlight">
+  <h3>Stage 3: AI-Assisted Document Extraction</h3>
+  <p><strong>The differentiator.</strong> Entity uploads PDFs (annual reports, ESG filings, utility bills, carbon assessments). The Climate Intelligence Layer&rsquo;s agentic AI automatically:</p>
+  <ul>
+    <li>Extracts Scope 1, 2, 3 emissions figures</li>
+    <li>Normalises across reporting frameworks (GHG Protocol, CDP, NHS Green Plan, SECR)</li>
+    <li>Detects water reuse, waste recycling, and target alignment</li>
+    <li>Benchmarks against existing regional entities</li>
+  </ul>
+  <p>This solves the &ldquo;chaos of unstructured data&rdquo; problem <em>at the point of entry</em>.</p>
+</div>
+
+<div class="card">
+  <h3>Stage 4: Baseline &amp; Sensor Planning</h3>
+  <p>Auto-generates a Neronis&reg; sensor deployment plan based on building type and count. Establishes energy baselines from uploaded data. Creates the initial Digital Twin shell for thermal calibration.</p>
+</div>
+
+<div class="card">
+  <h3>Stage 5: Module Activation Summary</h3>
+  <p>Readiness scorecard showing which modules are now active, what data is still missing, and next actions. &ldquo;Your data activates 4 of 11 modules. Upload Scope 3 supply chain data to unlock Climate Intelligence benchmarking.&rdquo;</p>
+</div>
+
+<!-- Implementation Sequence -->
+<h2>4. Recommended Implementation Sequence</h2>
+<div class="card">
+  <p><strong>Sprint 1 (Immediate):</strong> Scenario Cascade + Live Telemetry Simulation &mdash; the intellectual centrepiece paired with operational feel.</p>
+  <p><strong>Sprint 2:</strong> Regional Map Visualisation &mdash; the visual anchor for spatial storytelling with TVCA and NZIIC audiences.</p>
+  <p><strong>Sprint 3:</strong> AI Chat Interface + Report Generator &mdash; validates the agentic AI claim and demonstrates commercial utility.</p>
+</div>
+
+<!-- Architecture -->
+<h2>5. Technical Architecture Summary</h2>
+<div class="card">
+  <ul>
+    <li><strong>Frontend:</strong> React 18 + TypeScript + Vite + Tailwind CSS</li>
+    <li><strong>Charting:</strong> Recharts (BarChart, AreaChart, PieChart, RadarChart, ComposedChart)</li>
+    <li><strong>Icons:</strong> Lucide React</li>
+    <li><strong>Data:</strong> Comprehensive typed mock data (production backend TBD)</li>
+    <li><strong>Modules:</strong> 13 intelligence modules + onboarding wizard</li>
+    <li><strong>Security Design:</strong> UK data residency, IEC 62443-3-3, role-based access control</li>
+    <li><strong>Deployment:</strong> Secure-by-design web interface, desktop and mobile accessible</li>
+  </ul>
+</div>
+
+<div class="footer">
+  <p>brilAIante / GIS Innovation Ltd &mdash; NE-CEIH Hub Enhancement Roadmap &mdash; April 2026</p>
+  <p>CONFIDENTIAL &mdash; Not for external distribution without permission</p>
+</div>
+
+</div>
+</body>
+</html>
